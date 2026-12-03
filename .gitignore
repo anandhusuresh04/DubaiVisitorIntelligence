@@ -7,4 +7,8 @@
 !/docs/ARCHITECTURE.md
 !/docs/METHODOLOGY.md
 !/docs/RELEASE_SCOPE.md
+!/assets/
+/assets/*
+!/assets/banner.png
+!/assets/architecture.svg
 # Review and explicitly allow any additional files before staging.

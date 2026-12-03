@@ -4,6 +4,12 @@
 
 This document describes the private application's architecture at a high level. It does not include executable code, source records, geographic derivatives or numerical benchmarks.
 
+## System overview
+
+![Engineering architecture](../assets/architecture.svg)
+
+The analytical runtime and geographic renderer contribute to the application independently. The reference fixtures, tile reconciliation, browser checks and rights register support verification rather than granting release approval.
+
 ## System boundaries
 
 | Subsystem | Responsibility |

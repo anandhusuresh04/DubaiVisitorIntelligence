@@ -1,0 +1,10 @@
+# Documentation-only repository: default-deny new files.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/ARCHITECTURE.md
+!/docs/METHODOLOGY.md
+!/docs/RELEASE_SCOPE.md
+# Review and explicitly allow any additional files before staging.
